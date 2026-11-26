@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en:/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en/:/en/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr/:/fr/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr:/fr",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es/:/es/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es:/es",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja/:/ja/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja:/ja",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de/:/de/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de:/de",
-    "/content/696f3e84bf795426d5d1d8e7/configuration:/.helix/config.json",
-    "/content/696f3e84bf795426d5d1d8e7/metadata:/metadata.json",
-    "/content/696f3e84bf795426d5d1d8e7/redirects:/redirects.json",
-    "/content/696f3e84bf795426d5d1d8e7/placeholders:/placeholders.json"
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/en:/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/en/:/en/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/fr/:/fr/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/fr:/fr",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/es/:/es/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/es:/es",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/ja/:/ja/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/ja:/ja",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/de/:/de/",
+    "/content/nschutschenk/wcsc-20261126-175359/language-masters/de:/de",
+    "/content/nschutschenk/wcsc-20261126-175359/configuration:/.helix/config.json",
+    "/content/nschutschenk/wcsc-20261126-175359/metadata:/metadata.json",
+    "/content/nschutschenk/wcsc-20261126-175359/redirects:/redirects.json",
+    "/content/nschutschenk/wcsc-20261126-175359/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/696f3e84bf795426d5d1d8e7/",
-    "/content/dam/696f3e84bf795426d5d1d8e7/"
+    "/content/nschutschenk/wcsc-20261126-175359/",
+    "/content/dam/nschutschenk/wcsc-20261126-175359/"
   ]
 }
